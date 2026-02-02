@@ -1,0 +1,16 @@
+{
+  "name": "MXAI",
+  "symbol": "MXAI",
+  "description": "MXAI token - A fungible token on Solana",
+  "image": "https://raw.githubusercontent.com/KaKeimei/MXAI-Logo/master/mxai.PNG",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/KaKeimei/MXAI-Logo/master/mxai.PNG",
+        "type": "image/png"
+      }
+    ],
+    "category": "fungible"
+  }
+}
